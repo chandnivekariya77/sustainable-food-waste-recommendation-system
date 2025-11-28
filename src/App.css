@@ -1,0 +1,111 @@
+/* 🎨 Background gradient animation */
+@keyframes gradientFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* ✅ Professional title animation: fade-in & subtle zoom */
+@keyframes fadeZoom {
+  0% {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* 🌈 Background setup */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(270deg, #f0f4f8, #c2e9fb, #e0c3fc);
+  background-size: 600% 600%;
+  animation: gradientFlow 20s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+/* 🧊 App container */
+.app-container {
+  margin-top: 2rem;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 1rem;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(6px);
+  max-width: 600px;
+  width: 90%;
+}
+
+/* 🌟 Title styling with animation */
+.title {
+  font-weight: 700;
+  font-size: 2rem;
+  letter-spacing: 1px;
+  color: #2e3a59;
+  animation: fadeZoom 1s ease-out;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* 📝 Input card */
+.food-input-card {
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-radius: 1rem;
+}
+
+/* 🔘 Option buttons section */
+.option-buttons-card {
+  padding: 1.5rem;
+  border-radius: 1rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+/* 🚀 Button transitions */
+.option-button {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+}
+
+.option-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* 📱 Mobile responsiveness */
+@media (max-width: 600px) {
+  .app-container {
+    padding: 1rem;
+    margin: 1rem auto;
+    border-radius: 12px;
+  }
+
+  .title {
+    font-size: 1.6rem;
+    letter-spacing: 0.5px;
+  }
+
+  .MuiButton-root {
+    font-size: 0.85rem;
+    padding: 0.5rem 1rem;
+  }
+
+  .MuiTextField-root {
+    font-size: 0.9rem;
+  }
+}
